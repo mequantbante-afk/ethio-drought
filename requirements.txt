@@ -1,8 +1,7 @@
-streamlit
-pandas
-numpy==2.0.2
-joblib
+streamlit>=1.40,<2.0
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+plotly>=5.24,<7.0
+joblib>=1.4,<2.0
 scikit-learn==1.6.1
-xgboost==3.1.2
-plotly
-openpyxl
+xgboost==3.4.1
